@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: "Segoe UI", Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.parallax-section {
+  position: relative;
+  min-height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.section-top {
+  background-image: url("bg1.jpg");
+}
+
+.section-bottom {
+  background-image: url("bg2.jpg");
+}
+
+.overlay-box {
+  background-color: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  padding: 20px 32px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.overlay-box h1,
+.overlay-box h2 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.dark-section {
+  background-color: #000000;
+  color: #ffffff;
+  min-height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.dark-content {
+  max-width: 720px;
+}
+
+.dark-content h2 {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.dark-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #e5e7eb;
+}
